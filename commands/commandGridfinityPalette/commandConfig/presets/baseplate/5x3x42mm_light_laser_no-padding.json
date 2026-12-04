@@ -22,8 +22,8 @@
  "binZClearance": 0.15,
  "hasConnectionHoles": false,
  "connectionHoleDiameter": 0.32,
- "baseWidthUnit": 5,
- "baseLengthUnit": 5,
+ "baseWidthUnit": 4.2,
+ "baseLengthUnit": 4.2,
  "xyClearance": 0.025,
  "magnetDiameter": 0.61,
  "magnetDepth": 0.27999999999999997
