@@ -4,15 +4,20 @@
  "allowHalfBins": true,
  "priority": "width",
  "compareStandard": true,
- "layoutGrid": "optimized",
- "bedWidth": 23.8,
+ "layoutGrid": "standard",
+ "bedWidth": 25,
  "bedDepth": 22.8,
  "binBedWidth": null,
  "binBedDepth": null,
+ "padAlignX": "start",
+ "padAlignY": "end",
  "binStrategy": "uniform",
  "binPalette": "2x2, 1x1",
  "maxBinCellsWidth": 1,
  "maxBinCellsDepth": 2,
+ "generatePlates": true,
+ "generateBins": true,
+ "cutPlateCells": true,
  "items": [
   {
    "description": "18\" Kitchen",
@@ -46,5 +51,6 @@
   }
  ],
  "tileBinSettings": {},
- "customBins": []
+ "customBins": [],
+ "drawerMask": null
 }
